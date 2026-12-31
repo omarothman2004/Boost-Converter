@@ -1,6 +1,18 @@
 # Manufacturing
 
-> **Not ready to order.** Finish the [open items](../README.md#open-items) first.
+> **Run DRC before ordering.** See the [open items](../README.md#open-items).
+
+## Production files
+
+| File in `Design Files/production/` | Use |
+|---|---|
+| `Boost_Converter.zip` | Gerbers and drill files. Upload this to JLCPCB |
+| `bom.csv` | Parts list for assembly. The part number column is still empty |
+| `positions.csv` | Part positions for assembly |
+| `netlist.ipc` | Netlist for electrical testing |
+| `designators.csv` | Count of each reference |
+
+The gerbers were exported on 31 December 2026 and compared with the PCB file: the copper matches on both layers, with no shorts or breaks. The only known difference is the KiCad logo on the back, which has since been moved off TP4 in the PCB file.
 
 ## Board settings
 

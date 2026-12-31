@@ -4,7 +4,7 @@ A 2-layer switch-mode converter that steps 2.5 V DC up to 12 V at up to 120 mA. 
 
 **Status:** layout in final checks. Not yet built or tested, so the performance figures below are calculated, not measured.
 
-> **Gerbers are not included yet.** The last export was made before the test points changed, so it no longer matches the board. See [Open items](#open-items).
+> **Before ordering:** the gerbers in `Design Files/production/` match the board's copper, but a clean DRC report has not been recorded yet. See [Open items](#open-items).
 
 ## Specification
 
@@ -20,9 +20,8 @@ A 2-layer switch-mode converter that steps 2.5 V DC up to 12 V at up to 120 mA. 
 
 ## Open items
 
-1. Run DRC on the current board and fix any errors.
-2. Export new gerbers and check them against the board.
-3. Choose JLCPCB part numbers, using the ratings in [Manufacturing](Docs/manufacturing.md).
+1. Run DRC on the current board and confirm it shows no errors and no unconnected pads.
+2. For assembled boards only: choose JLCPCB part numbers, using the ratings in [Manufacturing](Docs/manufacturing.md).
 
 ## How it works
 
@@ -61,6 +60,7 @@ Test points: TP1 `VIN`, TP2 `GND`, TP3 `SW`, TP4 `FB`, TP5 `VOUT`.
 |---|---|
 | `3D Renders/` | Board images. Made before the test points changed from pads to loops |
 | `Design Files/` | KiCad project, schematic, PCB and BOM |
+| `Design Files/production/` | Gerbers, BOM, placement file and netlist, exported 31 December 2026 |
 | `Design Files/3D Models/` | Simple test-point loop models for the 3D viewer |
 | `Design Files/Boost Converter-backups/` | KiCad backups of earlier versions, for reference only. Do not manufacture from them |
 | `Docs/` | Design documentation |
