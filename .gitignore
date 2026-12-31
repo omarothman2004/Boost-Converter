@@ -1,0 +1,9 @@
+# KiCad per-user and temporary files
+*.kicad_prl
+*.lck
+fp-info-cache
+.history/
+_autosave-*
+
+# Old autorouter export (previous board layout)
+Design Files/Boost Converter.dsn
